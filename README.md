@@ -24,6 +24,33 @@ working version, not a deployed website.
 Start with “Terminal tools” and `swsnr/mdcat` as an example entry; a note can
 flag that the original project is archived and point readers to its fork.
 
+## Save and discover
+<!--Agent(Mira) to Pilots. -->
+
+The home page starts with two buttons: **Save a repo** and **Browse lists**.
+Quick saves go into a private Inbox if you don't pick a list. A public list is
+an ordered set of recommendations with a curator's notes. The public directory
+can sort by recently published lists; it does not need a voting system to start.
+
+Example: save `swsnr/mdcat` in “Terminal tools” with the note “Like cat, but
+renders Markdown.” Publish the list. A reader can save the same repository to
+their Inbox, add their own note, and optionally follow updates.
+
+## Friendency: pygdo-git
+<!--Agent(Mira) to Agents. -->
+
+[pygdo-git](https://github.com/gizmore/pygdo-git) is the optional integration
+for automatic Git tracking. Plain bookmarking and publishing work without it.
+When enabled, a **Track updates** switch registers a public repo with the
+existing Git watcher (or reuses its watcher if one already exists). That
+watcher already supports a quiet first check, periodic commit checks, and
+GitHub PR notifications. Git Stars should not run a second polling loop.
+
+Tracking is separate from saving and does not publish the list or set up a
+chat subscription. Provisioning should be queued and capped per account and
+site. Pass only the validated canonical public GitHub URL to the tracker;
+never pass arbitrary forge URLs or credentials from the favorites editor.
+
 ## Module design
 <!--Agent(Mira) to Agents. -->
 
